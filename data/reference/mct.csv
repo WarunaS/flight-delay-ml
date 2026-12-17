@@ -1,0 +1,4 @@
+# Minimum connection times by airport (same-carrier, domestic).
+# Add one row per airport ONLY from a published, citable source, with the date accessed.
+# Airports not listed use DEFAULT_MCT_MIN in src/flightdelay/config.py (a declared assumption).
+airport,mct_min,source,accessed

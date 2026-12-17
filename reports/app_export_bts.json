@@ -1,0 +1,1168 @@
+{
+  "source": "bts",
+  "model": "lgbm_rotation",
+  "note": "Validation-partition flights. Quantiles are calibrated arrival delay in minutes.",
+  "flights": [
+    {
+      "id": "UA2605_EWR_202509100729",
+      "flightCode": "UA 2605",
+      "from": "EWR",
+      "to": "SLC",
+      "date": "2025-09-10",
+      "depLocal": "07:29",
+      "arrLocal": "10:22",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "firstLeg",
+        "inbound": null,
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -38
+            },
+            {
+              "level": 0.05,
+              "minutes": -31
+            },
+            {
+              "level": 0.1,
+              "minutes": -29
+            },
+            {
+              "level": 0.25,
+              "minutes": -22
+            },
+            {
+              "level": 0.5,
+              "minutes": -13
+            },
+            {
+              "level": 0.75,
+              "minutes": -5
+            },
+            {
+              "level": 0.9,
+              "minutes": 8
+            },
+            {
+              "level": 0.95,
+              "minutes": 18
+            },
+            {
+              "level": 0.975,
+              "minutes": 47
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -39
+            },
+            {
+              "level": 0.05,
+              "minutes": -31
+            },
+            {
+              "level": 0.1,
+              "minutes": -29
+            },
+            {
+              "level": 0.25,
+              "minutes": -23
+            },
+            {
+              "level": 0.5,
+              "minutes": -13
+            },
+            {
+              "level": 0.75,
+              "minutes": -5
+            },
+            {
+              "level": 0.9,
+              "minutes": 9
+            },
+            {
+              "level": 0.95,
+              "minutes": 18
+            },
+            {
+              "level": 0.975,
+              "minutes": 48
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": -10
+    },
+    {
+      "id": "AA455_AUS_202508230600",
+      "flightCode": "AA 455",
+      "from": "AUS",
+      "to": "PHX",
+      "date": "2025-08-23",
+      "depLocal": "06:00",
+      "arrLocal": "06:23",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "firstLeg",
+        "inbound": null,
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -28
+            },
+            {
+              "level": 0.05,
+              "minutes": -25
+            },
+            {
+              "level": 0.1,
+              "minutes": -23
+            },
+            {
+              "level": 0.25,
+              "minutes": -19
+            },
+            {
+              "level": 0.5,
+              "minutes": -13
+            },
+            {
+              "level": 0.75,
+              "minutes": -6
+            },
+            {
+              "level": 0.9,
+              "minutes": 13
+            },
+            {
+              "level": 0.95,
+              "minutes": 39
+            },
+            {
+              "level": 0.975,
+              "minutes": 159
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -29
+            },
+            {
+              "level": 0.05,
+              "minutes": -25
+            },
+            {
+              "level": 0.1,
+              "minutes": -23
+            },
+            {
+              "level": 0.25,
+              "minutes": -19
+            },
+            {
+              "level": 0.5,
+              "minutes": -13
+            },
+            {
+              "level": 0.75,
+              "minutes": -6
+            },
+            {
+              "level": 0.9,
+              "minutes": 13
+            },
+            {
+              "level": 0.95,
+              "minutes": 39
+            },
+            {
+              "level": 0.975,
+              "minutes": 160
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": -12
+    },
+    {
+      "id": "UA1857_ORD_202507091050",
+      "flightCode": "UA 1857",
+      "from": "ORD",
+      "to": "MIA",
+      "date": "2025-07-09",
+      "depLocal": "10:50",
+      "arrLocal": "15:10",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "firstLeg",
+        "inbound": null,
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -32
+            },
+            {
+              "level": 0.05,
+              "minutes": -27
+            },
+            {
+              "level": 0.1,
+              "minutes": -24
+            },
+            {
+              "level": 0.25,
+              "minutes": -14
+            },
+            {
+              "level": 0.5,
+              "minutes": 1
+            },
+            {
+              "level": 0.75,
+              "minutes": 41
+            },
+            {
+              "level": 0.9,
+              "minutes": 122
+            },
+            {
+              "level": 0.95,
+              "minutes": 206
+            },
+            {
+              "level": 0.975,
+              "minutes": 278
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -32
+            },
+            {
+              "level": 0.05,
+              "minutes": -27
+            },
+            {
+              "level": 0.1,
+              "minutes": -24
+            },
+            {
+              "level": 0.25,
+              "minutes": -14
+            },
+            {
+              "level": 0.5,
+              "minutes": 1
+            },
+            {
+              "level": 0.75,
+              "minutes": 42
+            },
+            {
+              "level": 0.9,
+              "minutes": 122
+            },
+            {
+              "level": 0.95,
+              "minutes": 206
+            },
+            {
+              "level": 0.975,
+              "minutes": 278
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 29
+    },
+    {
+      "id": "AA673_ORD_202508081710",
+      "flightCode": "AA 673",
+      "from": "ORD",
+      "to": "LGA",
+      "date": "2025-08-08",
+      "depLocal": "17:10",
+      "arrLocal": "20:20",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundOnTime",
+        "inbound": {
+          "flightCode": "AA2278",
+          "from": "SAT",
+          "delayMin": -17,
+          "turnaroundMin": 70
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -25
+            },
+            {
+              "level": 0.05,
+              "minutes": -22
+            },
+            {
+              "level": 0.1,
+              "minutes": -16
+            },
+            {
+              "level": 0.25,
+              "minutes": -10
+            },
+            {
+              "level": 0.5,
+              "minutes": -1
+            },
+            {
+              "level": 0.75,
+              "minutes": 14
+            },
+            {
+              "level": 0.9,
+              "minutes": 59
+            },
+            {
+              "level": 0.95,
+              "minutes": 90
+            },
+            {
+              "level": 0.975,
+              "minutes": 137
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -25
+            },
+            {
+              "level": 0.05,
+              "minutes": -22
+            },
+            {
+              "level": 0.1,
+              "minutes": -16
+            },
+            {
+              "level": 0.25,
+              "minutes": -10
+            },
+            {
+              "level": 0.5,
+              "minutes": -1
+            },
+            {
+              "level": 0.75,
+              "minutes": 14
+            },
+            {
+              "level": 0.9,
+              "minutes": 59
+            },
+            {
+              "level": 0.95,
+              "minutes": 90
+            },
+            {
+              "level": 0.975,
+              "minutes": 137
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 4
+    },
+    {
+      "id": "WN2506_DEN_202507061935",
+      "flightCode": "WN 2506",
+      "from": "DEN",
+      "to": "DAL",
+      "date": "2025-07-06",
+      "depLocal": "19:35",
+      "arrLocal": "22:35",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundOnTime",
+        "inbound": {
+          "flightCode": "WN1227",
+          "from": "DAL",
+          "delayMin": 5,
+          "turnaroundMin": 40
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -21
+            },
+            {
+              "level": 0.05,
+              "minutes": -17
+            },
+            {
+              "level": 0.1,
+              "minutes": -13
+            },
+            {
+              "level": 0.25,
+              "minutes": -4
+            },
+            {
+              "level": 0.5,
+              "minutes": 7
+            },
+            {
+              "level": 0.75,
+              "minutes": 26
+            },
+            {
+              "level": 0.9,
+              "minutes": 43
+            },
+            {
+              "level": 0.95,
+              "minutes": 66
+            },
+            {
+              "level": 0.975,
+              "minutes": 90
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -21
+            },
+            {
+              "level": 0.05,
+              "minutes": -18
+            },
+            {
+              "level": 0.1,
+              "minutes": -13
+            },
+            {
+              "level": 0.25,
+              "minutes": -4
+            },
+            {
+              "level": 0.5,
+              "minutes": 7
+            },
+            {
+              "level": 0.75,
+              "minutes": 26
+            },
+            {
+              "level": 0.9,
+              "minutes": 43
+            },
+            {
+              "level": 0.95,
+              "minutes": 66
+            },
+            {
+              "level": 0.975,
+              "minutes": 90
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 228
+    },
+    {
+      "id": "AA1862_LAS_202509121047",
+      "flightCode": "AA 1862",
+      "from": "LAS",
+      "to": "CLT",
+      "date": "2025-09-12",
+      "depLocal": "10:47",
+      "arrLocal": "18:22",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundOnTime",
+        "inbound": {
+          "flightCode": "AA1584",
+          "from": "DFW",
+          "delayMin": -18,
+          "turnaroundMin": 71
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -33
+            },
+            {
+              "level": 0.05,
+              "minutes": -26
+            },
+            {
+              "level": 0.1,
+              "minutes": -20
+            },
+            {
+              "level": 0.25,
+              "minutes": -11
+            },
+            {
+              "level": 0.5,
+              "minutes": -2
+            },
+            {
+              "level": 0.75,
+              "minutes": 17
+            },
+            {
+              "level": 0.9,
+              "minutes": 38
+            },
+            {
+              "level": 0.95,
+              "minutes": 64
+            },
+            {
+              "level": 0.975,
+              "minutes": 73
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -33
+            },
+            {
+              "level": 0.05,
+              "minutes": -26
+            },
+            {
+              "level": 0.1,
+              "minutes": -20
+            },
+            {
+              "level": 0.25,
+              "minutes": -11
+            },
+            {
+              "level": 0.5,
+              "minutes": -2
+            },
+            {
+              "level": 0.75,
+              "minutes": 17
+            },
+            {
+              "level": 0.9,
+              "minutes": 38
+            },
+            {
+              "level": 0.95,
+              "minutes": 64
+            },
+            {
+              "level": 0.975,
+              "minutes": 73
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": -22
+    },
+    {
+      "id": "UA2633_SAN_202507192220",
+      "flightCode": "UA 2633",
+      "from": "SAN",
+      "to": "ORD",
+      "date": "2025-07-19",
+      "depLocal": "22:20",
+      "arrLocal": "04:30",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundLateSlack",
+        "inbound": {
+          "flightCode": "UA2417",
+          "from": "ORD",
+          "delayMin": 98,
+          "turnaroundMin": 225
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -44
+            },
+            {
+              "level": 0.05,
+              "minutes": -43
+            },
+            {
+              "level": 0.1,
+              "minutes": -36
+            },
+            {
+              "level": 0.25,
+              "minutes": -28
+            },
+            {
+              "level": 0.5,
+              "minutes": -18
+            },
+            {
+              "level": 0.75,
+              "minutes": -3
+            },
+            {
+              "level": 0.9,
+              "minutes": 18
+            },
+            {
+              "level": 0.95,
+              "minutes": 45
+            },
+            {
+              "level": 0.975,
+              "minutes": 88
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -44
+            },
+            {
+              "level": 0.05,
+              "minutes": -43
+            },
+            {
+              "level": 0.1,
+              "minutes": -36
+            },
+            {
+              "level": 0.25,
+              "minutes": -28
+            },
+            {
+              "level": 0.5,
+              "minutes": -18
+            },
+            {
+              "level": 0.75,
+              "minutes": -3
+            },
+            {
+              "level": 0.9,
+              "minutes": 17
+            },
+            {
+              "level": 0.95,
+              "minutes": 45
+            },
+            {
+              "level": 0.975,
+              "minutes": 89
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": -15
+    },
+    {
+      "id": "UA767_ORD_202508212008",
+      "flightCode": "UA 767",
+      "from": "ORD",
+      "to": "DEN",
+      "date": "2025-08-21",
+      "depLocal": "20:08",
+      "arrLocal": "21:59",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundLateSlack",
+        "inbound": {
+          "flightCode": "UA1069",
+          "from": "LAX",
+          "delayMin": 15,
+          "turnaroundMin": 75
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -24
+            },
+            {
+              "level": 0.05,
+              "minutes": -20
+            },
+            {
+              "level": 0.1,
+              "minutes": -12
+            },
+            {
+              "level": 0.25,
+              "minutes": 3
+            },
+            {
+              "level": 0.5,
+              "minutes": 21
+            },
+            {
+              "level": 0.75,
+              "minutes": 51
+            },
+            {
+              "level": 0.9,
+              "minutes": 97
+            },
+            {
+              "level": 0.95,
+              "minutes": 124
+            },
+            {
+              "level": 0.975,
+              "minutes": 172
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -25
+            },
+            {
+              "level": 0.05,
+              "minutes": -20
+            },
+            {
+              "level": 0.1,
+              "minutes": -11
+            },
+            {
+              "level": 0.25,
+              "minutes": 3
+            },
+            {
+              "level": 0.5,
+              "minutes": 21
+            },
+            {
+              "level": 0.75,
+              "minutes": 51
+            },
+            {
+              "level": 0.9,
+              "minutes": 97
+            },
+            {
+              "level": 0.95,
+              "minutes": 124
+            },
+            {
+              "level": 0.975,
+              "minutes": 172
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 26
+    },
+    {
+      "id": "F92745_TPA_202507072150",
+      "flightCode": "F9 2745",
+      "from": "TPA",
+      "to": "DEN",
+      "date": "2025-07-07",
+      "depLocal": "21:50",
+      "arrLocal": "23:56",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundLateSlack",
+        "inbound": {
+          "flightCode": "F92215",
+          "from": "SJU",
+          "delayMin": 27,
+          "turnaroundMin": 60
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -24
+            },
+            {
+              "level": 0.05,
+              "minutes": -20
+            },
+            {
+              "level": 0.1,
+              "minutes": -13
+            },
+            {
+              "level": 0.25,
+              "minutes": -1
+            },
+            {
+              "level": 0.5,
+              "minutes": 21
+            },
+            {
+              "level": 0.75,
+              "minutes": 52
+            },
+            {
+              "level": 0.9,
+              "minutes": 83
+            },
+            {
+              "level": 0.95,
+              "minutes": 98
+            },
+            {
+              "level": 0.975,
+              "minutes": 117
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -24
+            },
+            {
+              "level": 0.05,
+              "minutes": -20
+            },
+            {
+              "level": 0.1,
+              "minutes": -13
+            },
+            {
+              "level": 0.25,
+              "minutes": -1
+            },
+            {
+              "level": 0.5,
+              "minutes": 21
+            },
+            {
+              "level": 0.75,
+              "minutes": 51
+            },
+            {
+              "level": 0.9,
+              "minutes": 83
+            },
+            {
+              "level": 0.95,
+              "minutes": 98
+            },
+            {
+              "level": 0.975,
+              "minutes": 117
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 11
+    },
+    {
+      "id": "WN2158_DAL_202507252040",
+      "flightCode": "WN 2158",
+      "from": "DAL",
+      "to": "ATL",
+      "date": "2025-07-25",
+      "depLocal": "20:40",
+      "arrLocal": "23:40",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundLateTight",
+        "inbound": {
+          "flightCode": "WN1670",
+          "from": "BWI",
+          "delayMin": 125,
+          "turnaroundMin": 55
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": 76
+            },
+            {
+              "level": 0.05,
+              "minutes": 84
+            },
+            {
+              "level": 0.1,
+              "minutes": 91
+            },
+            {
+              "level": 0.25,
+              "minutes": 113
+            },
+            {
+              "level": 0.5,
+              "minutes": 147
+            },
+            {
+              "level": 0.75,
+              "minutes": 183
+            },
+            {
+              "level": 0.9,
+              "minutes": 251
+            },
+            {
+              "level": 0.95,
+              "minutes": 286
+            },
+            {
+              "level": 0.975,
+              "minutes": 298
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": 79
+            },
+            {
+              "level": 0.05,
+              "minutes": 86
+            },
+            {
+              "level": 0.1,
+              "minutes": 92
+            },
+            {
+              "level": 0.25,
+              "minutes": 113
+            },
+            {
+              "level": 0.5,
+              "minutes": 147
+            },
+            {
+              "level": 0.75,
+              "minutes": 183
+            },
+            {
+              "level": 0.9,
+              "minutes": 250
+            },
+            {
+              "level": 0.95,
+              "minutes": 284
+            },
+            {
+              "level": 0.975,
+              "minutes": 296
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 235
+    },
+    {
+      "id": "WN3771_MDW_202508151805",
+      "flightCode": "WN 3771",
+      "from": "MDW",
+      "to": "STL",
+      "date": "2025-08-15",
+      "depLocal": "18:05",
+      "arrLocal": "19:20",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundLateTight",
+        "inbound": {
+          "flightCode": "WN2546",
+          "from": "SJC",
+          "delayMin": 25,
+          "turnaroundMin": 45
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -17
+            },
+            {
+              "level": 0.05,
+              "minutes": -12
+            },
+            {
+              "level": 0.1,
+              "minutes": -9
+            },
+            {
+              "level": 0.25,
+              "minutes": -1
+            },
+            {
+              "level": 0.5,
+              "minutes": 10
+            },
+            {
+              "level": 0.75,
+              "minutes": 30
+            },
+            {
+              "level": 0.9,
+              "minutes": 52
+            },
+            {
+              "level": 0.95,
+              "minutes": 74
+            },
+            {
+              "level": 0.975,
+              "minutes": 104
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -14
+            },
+            {
+              "level": 0.05,
+              "minutes": -10
+            },
+            {
+              "level": 0.1,
+              "minutes": -8
+            },
+            {
+              "level": 0.25,
+              "minutes": 0
+            },
+            {
+              "level": 0.5,
+              "minutes": 10
+            },
+            {
+              "level": 0.75,
+              "minutes": 29
+            },
+            {
+              "level": 0.9,
+              "minutes": 51
+            },
+            {
+              "level": 0.95,
+              "minutes": 71
+            },
+            {
+              "level": 0.975,
+              "minutes": 101
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 5
+    },
+    {
+      "id": "UA2229_BOS_202508072020",
+      "flightCode": "UA 2229",
+      "from": "BOS",
+      "to": "ORD",
+      "date": "2025-08-07",
+      "depLocal": "20:20",
+      "arrLocal": "22:12",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundLateTight",
+        "inbound": {
+          "flightCode": "UA1677",
+          "from": "ORD",
+          "delayMin": 43,
+          "turnaroundMin": 62
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -15
+            },
+            {
+              "level": 0.05,
+              "minutes": -9
+            },
+            {
+              "level": 0.1,
+              "minutes": -1
+            },
+            {
+              "level": 0.25,
+              "minutes": 13
+            },
+            {
+              "level": 0.5,
+              "minutes": 27
+            },
+            {
+              "level": 0.75,
+              "minutes": 49
+            },
+            {
+              "level": 0.9,
+              "minutes": 75
+            },
+            {
+              "level": 0.95,
+              "minutes": 124
+            },
+            {
+              "level": 0.975,
+              "minutes": 137
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -13
+            },
+            {
+              "level": 0.05,
+              "minutes": -6
+            },
+            {
+              "level": 0.1,
+              "minutes": 1
+            },
+            {
+              "level": 0.25,
+              "minutes": 13
+            },
+            {
+              "level": 0.5,
+              "minutes": 27
+            },
+            {
+              "level": 0.75,
+              "minutes": 48
+            },
+            {
+              "level": 0.9,
+              "minutes": 74
+            },
+            {
+              "level": 0.95,
+              "minutes": 122
+            },
+            {
+              "level": 0.975,
+              "minutes": 134
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 33
+    }
+  ]
+}

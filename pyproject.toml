@@ -1,0 +1,26 @@
+[project]
+name = "flightdelay"
+version = "0.1.0"
+description = "Rotation-aware conformal prediction intervals for flight arrival delay (MSc COMP1885 individual project)"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2",
+    "pyarrow>=16",
+    "requests>=2.31",
+    "numpy>=1.26",
+    "lightgbm>=4.3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "scipy>=1.11"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,17 @@
+[
+  {
+    "run_id": "20261215T005931Z",
+    "at": "2026-12-15T01:24:01+00:00",
+    "script": "scripts/stage2_conformal.py"
+  },
+  {
+    "run_id": "20261215T005931Z",
+    "at": "2026-12-15T01:27:02+00:00",
+    "script": "scripts/stage2_conformal.py"
+  },
+  {
+    "run_id": "20261215T005931Z",
+    "at": "2026-12-15T01:28:09+00:00",
+    "script": "scripts/stage3_risk.py"
+  }
+]

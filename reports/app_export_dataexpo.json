@@ -1,0 +1,1168 @@
+{
+  "source": "dataexpo",
+  "model": "lgbm_rotation",
+  "note": "Validation-partition flights. Quantiles are calibrated arrival delay in minutes.",
+  "flights": [
+    {
+      "id": "DL1651_CLT_200712140715",
+      "flightCode": "DL 1651",
+      "from": "CLT",
+      "to": "ATL",
+      "date": "2007-12-14",
+      "depLocal": "07:15",
+      "arrLocal": "08:32",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "firstLeg",
+        "inbound": null,
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -21
+            },
+            {
+              "level": 0.05,
+              "minutes": -17
+            },
+            {
+              "level": 0.1,
+              "minutes": -11
+            },
+            {
+              "level": 0.25,
+              "minutes": -5
+            },
+            {
+              "level": 0.5,
+              "minutes": 3
+            },
+            {
+              "level": 0.75,
+              "minutes": 15
+            },
+            {
+              "level": 0.9,
+              "minutes": 28
+            },
+            {
+              "level": 0.95,
+              "minutes": 37
+            },
+            {
+              "level": 0.975,
+              "minutes": 62
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -21
+            },
+            {
+              "level": 0.05,
+              "minutes": -17
+            },
+            {
+              "level": 0.1,
+              "minutes": -12
+            },
+            {
+              "level": 0.25,
+              "minutes": -5
+            },
+            {
+              "level": 0.5,
+              "minutes": 3
+            },
+            {
+              "level": 0.75,
+              "minutes": 15
+            },
+            {
+              "level": 0.9,
+              "minutes": 28
+            },
+            {
+              "level": 0.95,
+              "minutes": 37
+            },
+            {
+              "level": 0.975,
+              "minutes": 62
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": -2
+    },
+    {
+      "id": "US103_LAS_200712080915",
+      "flightCode": "US 103",
+      "from": "LAS",
+      "to": "LAX",
+      "date": "2007-12-08",
+      "depLocal": "09:15",
+      "arrLocal": "10:29",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "firstLeg",
+        "inbound": null,
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -19
+            },
+            {
+              "level": 0.05,
+              "minutes": -17
+            },
+            {
+              "level": 0.1,
+              "minutes": -14
+            },
+            {
+              "level": 0.25,
+              "minutes": -7
+            },
+            {
+              "level": 0.5,
+              "minutes": 2
+            },
+            {
+              "level": 0.75,
+              "minutes": 15
+            },
+            {
+              "level": 0.9,
+              "minutes": 42
+            },
+            {
+              "level": 0.95,
+              "minutes": 60
+            },
+            {
+              "level": 0.975,
+              "minutes": 94
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -19
+            },
+            {
+              "level": 0.05,
+              "minutes": -17
+            },
+            {
+              "level": 0.1,
+              "minutes": -14
+            },
+            {
+              "level": 0.25,
+              "minutes": -7
+            },
+            {
+              "level": 0.5,
+              "minutes": 2
+            },
+            {
+              "level": 0.75,
+              "minutes": 15
+            },
+            {
+              "level": 0.9,
+              "minutes": 42
+            },
+            {
+              "level": 0.95,
+              "minutes": 60
+            },
+            {
+              "level": 0.975,
+              "minutes": 94
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 56
+    },
+    {
+      "id": "EV4537_BNA_200711270605",
+      "flightCode": "EV 4537",
+      "from": "BNA",
+      "to": "CVG",
+      "date": "2007-11-27",
+      "depLocal": "06:05",
+      "arrLocal": "08:20",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "firstLeg",
+        "inbound": null,
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -23
+            },
+            {
+              "level": 0.05,
+              "minutes": -20
+            },
+            {
+              "level": 0.1,
+              "minutes": -13
+            },
+            {
+              "level": 0.25,
+              "minutes": -9
+            },
+            {
+              "level": 0.5,
+              "minutes": -1
+            },
+            {
+              "level": 0.75,
+              "minutes": 7
+            },
+            {
+              "level": 0.9,
+              "minutes": 13
+            },
+            {
+              "level": 0.95,
+              "minutes": 38
+            },
+            {
+              "level": 0.975,
+              "minutes": 89
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -23
+            },
+            {
+              "level": 0.05,
+              "minutes": -20
+            },
+            {
+              "level": 0.1,
+              "minutes": -13
+            },
+            {
+              "level": 0.25,
+              "minutes": -9
+            },
+            {
+              "level": 0.5,
+              "minutes": -1
+            },
+            {
+              "level": 0.75,
+              "minutes": 7
+            },
+            {
+              "level": 0.9,
+              "minutes": 13
+            },
+            {
+              "level": 0.95,
+              "minutes": 38
+            },
+            {
+              "level": 0.975,
+              "minutes": 89
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 5
+    },
+    {
+      "id": "WN2986_SLC_200712111955",
+      "flightCode": "WN 2986",
+      "from": "SLC",
+      "to": "LAX",
+      "date": "2007-12-11",
+      "depLocal": "19:55",
+      "arrLocal": "20:50",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundOnTime",
+        "inbound": {
+          "flightCode": "WN2899",
+          "from": "LAX",
+          "delayMin": 8,
+          "turnaroundMin": 20
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -14
+            },
+            {
+              "level": 0.05,
+              "minutes": -12
+            },
+            {
+              "level": 0.1,
+              "minutes": -7
+            },
+            {
+              "level": 0.25,
+              "minutes": -5
+            },
+            {
+              "level": 0.5,
+              "minutes": 2
+            },
+            {
+              "level": 0.75,
+              "minutes": 10
+            },
+            {
+              "level": 0.9,
+              "minutes": 28
+            },
+            {
+              "level": 0.95,
+              "minutes": 34
+            },
+            {
+              "level": 0.975,
+              "minutes": 43
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -15
+            },
+            {
+              "level": 0.05,
+              "minutes": -12
+            },
+            {
+              "level": 0.1,
+              "minutes": -7
+            },
+            {
+              "level": 0.25,
+              "minutes": -5
+            },
+            {
+              "level": 0.5,
+              "minutes": 2
+            },
+            {
+              "level": 0.75,
+              "minutes": 10
+            },
+            {
+              "level": 0.9,
+              "minutes": 28
+            },
+            {
+              "level": 0.95,
+              "minutes": 34
+            },
+            {
+              "level": 0.975,
+              "minutes": 43
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": -10
+    },
+    {
+      "id": "US683_PHX_200711141627",
+      "flightCode": "US 683",
+      "from": "PHX",
+      "to": "EWR",
+      "date": "2007-11-14",
+      "depLocal": "16:27",
+      "arrLocal": "23:13",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundOnTime",
+        "inbound": {
+          "flightCode": "US683",
+          "from": "SFO",
+          "delayMin": 4,
+          "turnaroundMin": 66
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -34
+            },
+            {
+              "level": 0.05,
+              "minutes": -27
+            },
+            {
+              "level": 0.1,
+              "minutes": -21
+            },
+            {
+              "level": 0.25,
+              "minutes": -11
+            },
+            {
+              "level": 0.5,
+              "minutes": 1
+            },
+            {
+              "level": 0.75,
+              "minutes": 20
+            },
+            {
+              "level": 0.9,
+              "minutes": 54
+            },
+            {
+              "level": 0.95,
+              "minutes": 88
+            },
+            {
+              "level": 0.975,
+              "minutes": 105
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -34
+            },
+            {
+              "level": 0.05,
+              "minutes": -28
+            },
+            {
+              "level": 0.1,
+              "minutes": -21
+            },
+            {
+              "level": 0.25,
+              "minutes": -11
+            },
+            {
+              "level": 0.5,
+              "minutes": 1
+            },
+            {
+              "level": 0.75,
+              "minutes": 20
+            },
+            {
+              "level": 0.9,
+              "minutes": 54
+            },
+            {
+              "level": 0.95,
+              "minutes": 88
+            },
+            {
+              "level": 0.975,
+              "minutes": 105
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": -21
+    },
+    {
+      "id": "FL80_FLL_200801101743",
+      "flightCode": "FL 80",
+      "from": "FLL",
+      "to": "ATL",
+      "date": "2008-01-10",
+      "depLocal": "17:43",
+      "arrLocal": "19:33",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundOnTime",
+        "inbound": {
+          "flightCode": "FL758",
+          "from": "PHL",
+          "delayMin": 0,
+          "turnaroundMin": 35
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -18
+            },
+            {
+              "level": 0.05,
+              "minutes": -13
+            },
+            {
+              "level": 0.1,
+              "minutes": -8
+            },
+            {
+              "level": 0.25,
+              "minutes": 0
+            },
+            {
+              "level": 0.5,
+              "minutes": 6
+            },
+            {
+              "level": 0.75,
+              "minutes": 18
+            },
+            {
+              "level": 0.9,
+              "minutes": 23
+            },
+            {
+              "level": 0.95,
+              "minutes": 34
+            },
+            {
+              "level": 0.975,
+              "minutes": 55
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -18
+            },
+            {
+              "level": 0.05,
+              "minutes": -13
+            },
+            {
+              "level": 0.1,
+              "minutes": -8
+            },
+            {
+              "level": 0.25,
+              "minutes": 0
+            },
+            {
+              "level": 0.5,
+              "minutes": 6
+            },
+            {
+              "level": 0.75,
+              "minutes": 18
+            },
+            {
+              "level": 0.9,
+              "minutes": 23
+            },
+            {
+              "level": 0.95,
+              "minutes": 34
+            },
+            {
+              "level": 0.975,
+              "minutes": 55
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 18
+    },
+    {
+      "id": "NW1198_LAS_200711191800",
+      "flightCode": "NW 1198",
+      "from": "LAS",
+      "to": "DTW",
+      "date": "2007-11-19",
+      "depLocal": "18:00",
+      "arrLocal": "00:45",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundLateSlack",
+        "inbound": {
+          "flightCode": "NW779",
+          "from": "MSP",
+          "delayMin": 52,
+          "turnaroundMin": 112
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -23
+            },
+            {
+              "level": 0.05,
+              "minutes": -20
+            },
+            {
+              "level": 0.1,
+              "minutes": -14
+            },
+            {
+              "level": 0.25,
+              "minutes": -3
+            },
+            {
+              "level": 0.5,
+              "minutes": 9
+            },
+            {
+              "level": 0.75,
+              "minutes": 28
+            },
+            {
+              "level": 0.9,
+              "minutes": 65
+            },
+            {
+              "level": 0.95,
+              "minutes": 70
+            },
+            {
+              "level": 0.975,
+              "minutes": 110
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -22
+            },
+            {
+              "level": 0.05,
+              "minutes": -20
+            },
+            {
+              "level": 0.1,
+              "minutes": -14
+            },
+            {
+              "level": 0.25,
+              "minutes": -2
+            },
+            {
+              "level": 0.5,
+              "minutes": 9
+            },
+            {
+              "level": 0.75,
+              "minutes": 28
+            },
+            {
+              "level": 0.9,
+              "minutes": 65
+            },
+            {
+              "level": 0.95,
+              "minutes": 70
+            },
+            {
+              "level": 0.975,
+              "minutes": 109
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 25
+    },
+    {
+      "id": "B6182_SAN_200712141325",
+      "flightCode": "B6 182",
+      "from": "SAN",
+      "to": "JFK",
+      "date": "2007-12-14",
+      "depLocal": "13:25",
+      "arrLocal": "21:45",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundLateSlack",
+        "inbound": {
+          "flightCode": "B6181",
+          "from": "JFK",
+          "delayMin": 18,
+          "turnaroundMin": 55
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -20
+            },
+            {
+              "level": 0.05,
+              "minutes": -15
+            },
+            {
+              "level": 0.1,
+              "minutes": -8
+            },
+            {
+              "level": 0.25,
+              "minutes": 3
+            },
+            {
+              "level": 0.5,
+              "minutes": 20
+            },
+            {
+              "level": 0.75,
+              "minutes": 52
+            },
+            {
+              "level": 0.9,
+              "minutes": 93
+            },
+            {
+              "level": 0.95,
+              "minutes": 145
+            },
+            {
+              "level": 0.975,
+              "minutes": 190
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -19
+            },
+            {
+              "level": 0.05,
+              "minutes": -15
+            },
+            {
+              "level": 0.1,
+              "minutes": -8
+            },
+            {
+              "level": 0.25,
+              "minutes": 3
+            },
+            {
+              "level": 0.5,
+              "minutes": 20
+            },
+            {
+              "level": 0.75,
+              "minutes": 51
+            },
+            {
+              "level": 0.9,
+              "minutes": 92
+            },
+            {
+              "level": 0.95,
+              "minutes": 145
+            },
+            {
+              "level": 0.975,
+              "minutes": 190
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 8
+    },
+    {
+      "id": "UA387_DEN_200712162148",
+      "flightCode": "UA 387",
+      "from": "DEN",
+      "to": "SLC",
+      "date": "2007-12-16",
+      "depLocal": "21:48",
+      "arrLocal": "23:16",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundLateSlack",
+        "inbound": {
+          "flightCode": "UA633",
+          "from": "ORD",
+          "delayMin": 18,
+          "turnaroundMin": 85
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -20
+            },
+            {
+              "level": 0.05,
+              "minutes": -18
+            },
+            {
+              "level": 0.1,
+              "minutes": -15
+            },
+            {
+              "level": 0.25,
+              "minutes": -10
+            },
+            {
+              "level": 0.5,
+              "minutes": 0
+            },
+            {
+              "level": 0.75,
+              "minutes": 14
+            },
+            {
+              "level": 0.9,
+              "minutes": 37
+            },
+            {
+              "level": 0.95,
+              "minutes": 53
+            },
+            {
+              "level": 0.975,
+              "minutes": 79
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -20
+            },
+            {
+              "level": 0.05,
+              "minutes": -17
+            },
+            {
+              "level": 0.1,
+              "minutes": -15
+            },
+            {
+              "level": 0.25,
+              "minutes": -10
+            },
+            {
+              "level": 0.5,
+              "minutes": 0
+            },
+            {
+              "level": 0.75,
+              "minutes": 13
+            },
+            {
+              "level": 0.9,
+              "minutes": 37
+            },
+            {
+              "level": 0.95,
+              "minutes": 53
+            },
+            {
+              "level": 0.975,
+              "minutes": 79
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": -4
+    },
+    {
+      "id": "MQ4901_LGA_200711011640",
+      "flightCode": "MQ 4901",
+      "from": "LGA",
+      "to": "CLT",
+      "date": "2007-11-01",
+      "depLocal": "16:40",
+      "arrLocal": "18:50",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundLateTight",
+        "inbound": {
+          "flightCode": "MQ4818",
+          "from": "BOS",
+          "delayMin": 36,
+          "turnaroundMin": 40
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -9
+            },
+            {
+              "level": 0.05,
+              "minutes": -3
+            },
+            {
+              "level": 0.1,
+              "minutes": 3
+            },
+            {
+              "level": 0.25,
+              "minutes": 19
+            },
+            {
+              "level": 0.5,
+              "minutes": 37
+            },
+            {
+              "level": 0.75,
+              "minutes": 62
+            },
+            {
+              "level": 0.9,
+              "minutes": 84
+            },
+            {
+              "level": 0.95,
+              "minutes": 118
+            },
+            {
+              "level": 0.975,
+              "minutes": 142
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -7
+            },
+            {
+              "level": 0.05,
+              "minutes": -2
+            },
+            {
+              "level": 0.1,
+              "minutes": 4
+            },
+            {
+              "level": 0.25,
+              "minutes": 20
+            },
+            {
+              "level": 0.5,
+              "minutes": 37
+            },
+            {
+              "level": 0.75,
+              "minutes": 62
+            },
+            {
+              "level": 0.9,
+              "minutes": 84
+            },
+            {
+              "level": 0.95,
+              "minutes": 116
+            },
+            {
+              "level": 0.975,
+              "minutes": 140
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 51
+    },
+    {
+      "id": "DL728_DFW_200712291742",
+      "flightCode": "DL 728",
+      "from": "DFW",
+      "to": "ATL",
+      "date": "2007-12-29",
+      "depLocal": "17:42",
+      "arrLocal": "20:49",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundLateTight",
+        "inbound": {
+          "flightCode": "DL969",
+          "from": "ATL",
+          "delayMin": 19,
+          "turnaroundMin": 43
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -17
+            },
+            {
+              "level": 0.05,
+              "minutes": -16
+            },
+            {
+              "level": 0.1,
+              "minutes": -12
+            },
+            {
+              "level": 0.25,
+              "minutes": -1
+            },
+            {
+              "level": 0.5,
+              "minutes": 10
+            },
+            {
+              "level": 0.75,
+              "minutes": 24
+            },
+            {
+              "level": 0.9,
+              "minutes": 52
+            },
+            {
+              "level": 0.95,
+              "minutes": 78
+            },
+            {
+              "level": 0.975,
+              "minutes": 126
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -15
+            },
+            {
+              "level": 0.05,
+              "minutes": -14
+            },
+            {
+              "level": 0.1,
+              "minutes": -11
+            },
+            {
+              "level": 0.25,
+              "minutes": 0
+            },
+            {
+              "level": 0.5,
+              "minutes": 10
+            },
+            {
+              "level": 0.75,
+              "minutes": 24
+            },
+            {
+              "level": 0.9,
+              "minutes": 51
+            },
+            {
+              "level": 0.95,
+              "minutes": 77
+            },
+            {
+              "level": 0.975,
+              "minutes": 124
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 57
+    },
+    {
+      "id": "AA2085_ORD_200712171655",
+      "flightCode": "AA 2085",
+      "from": "ORD",
+      "to": "MCI",
+      "date": "2007-12-17",
+      "depLocal": "16:55",
+      "arrLocal": "18:25",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundLateTight",
+        "inbound": {
+          "flightCode": "AA640",
+          "from": "STL",
+          "delayMin": 48,
+          "turnaroundMin": 45
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": 5
+            },
+            {
+              "level": 0.05,
+              "minutes": 11
+            },
+            {
+              "level": 0.1,
+              "minutes": 20
+            },
+            {
+              "level": 0.25,
+              "minutes": 33
+            },
+            {
+              "level": 0.5,
+              "minutes": 45
+            },
+            {
+              "level": 0.75,
+              "minutes": 63
+            },
+            {
+              "level": 0.9,
+              "minutes": 94
+            },
+            {
+              "level": 0.95,
+              "minutes": 117
+            },
+            {
+              "level": 0.975,
+              "minutes": 151
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": 7
+            },
+            {
+              "level": 0.05,
+              "minutes": 12
+            },
+            {
+              "level": 0.1,
+              "minutes": 21
+            },
+            {
+              "level": 0.25,
+              "minutes": 33
+            },
+            {
+              "level": 0.5,
+              "minutes": 45
+            },
+            {
+              "level": 0.75,
+              "minutes": 63
+            },
+            {
+              "level": 0.9,
+              "minutes": 93
+            },
+            {
+              "level": 0.95,
+              "minutes": 116
+            },
+            {
+              "level": 0.975,
+              "minutes": 149
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 30
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.DS_Store
+
+# Full BTS downloads and derived files are large and re-creatable (see README_1885.txt).
+data/raw/
+data/interim/
+reports/*.parquet
+
+# The small sample in data/sample/ IS committed: it ships with the submission.
+
+# Smoke-test artefacts from synthetic data.
+models/*synthetic*/

@@ -1,0 +1,1168 @@
+{
+  "source": "synthetic",
+  "model": "lgbm_rotation",
+  "note": "Validation-partition flights. Quantiles are calibrated arrival delay in minutes.",
+  "flights": [
+    {
+      "id": "XA1000_A02_202502200814",
+      "flightCode": "XA 1000",
+      "from": "A02",
+      "to": "A09",
+      "date": "2025-02-20",
+      "depLocal": "08:14",
+      "arrLocal": "09:38",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "firstLeg",
+        "inbound": null,
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -15
+            },
+            {
+              "level": 0.05,
+              "minutes": -12
+            },
+            {
+              "level": 0.1,
+              "minutes": -8
+            },
+            {
+              "level": 0.25,
+              "minutes": -4
+            },
+            {
+              "level": 0.5,
+              "minutes": 1
+            },
+            {
+              "level": 0.75,
+              "minutes": 11
+            },
+            {
+              "level": 0.9,
+              "minutes": 23
+            },
+            {
+              "level": 0.95,
+              "minutes": 30
+            },
+            {
+              "level": 0.975,
+              "minutes": 47
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -16
+            },
+            {
+              "level": 0.05,
+              "minutes": -13
+            },
+            {
+              "level": 0.1,
+              "minutes": -9
+            },
+            {
+              "level": 0.25,
+              "minutes": -5
+            },
+            {
+              "level": 0.5,
+              "minutes": 1
+            },
+            {
+              "level": 0.75,
+              "minutes": 11
+            },
+            {
+              "level": 0.9,
+              "minutes": 23
+            },
+            {
+              "level": 0.95,
+              "minutes": 31
+            },
+            {
+              "level": 0.975,
+              "minutes": 48
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": -21
+    },
+    {
+      "id": "XB1490_A07_202502180853",
+      "flightCode": "XB 1490",
+      "from": "A07",
+      "to": "A02",
+      "date": "2025-02-18",
+      "depLocal": "08:53",
+      "arrLocal": "12:18",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "firstLeg",
+        "inbound": null,
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -16
+            },
+            {
+              "level": 0.05,
+              "minutes": -13
+            },
+            {
+              "level": 0.1,
+              "minutes": -9
+            },
+            {
+              "level": 0.25,
+              "minutes": -3
+            },
+            {
+              "level": 0.5,
+              "minutes": 1
+            },
+            {
+              "level": 0.75,
+              "minutes": 15
+            },
+            {
+              "level": 0.9,
+              "minutes": 27
+            },
+            {
+              "level": 0.95,
+              "minutes": 36
+            },
+            {
+              "level": 0.975,
+              "minutes": 50
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -16
+            },
+            {
+              "level": 0.05,
+              "minutes": -13
+            },
+            {
+              "level": 0.1,
+              "minutes": -9
+            },
+            {
+              "level": 0.25,
+              "minutes": -3
+            },
+            {
+              "level": 0.5,
+              "minutes": 1
+            },
+            {
+              "level": 0.75,
+              "minutes": 15
+            },
+            {
+              "level": 0.9,
+              "minutes": 28
+            },
+            {
+              "level": 0.95,
+              "minutes": 36
+            },
+            {
+              "level": 0.975,
+              "minutes": 51
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": -12
+    },
+    {
+      "id": "XB1250_A02_202502160643",
+      "flightCode": "XB 1250",
+      "from": "A02",
+      "to": "A04",
+      "date": "2025-02-16",
+      "depLocal": "06:43",
+      "arrLocal": "10:30",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "firstLeg",
+        "inbound": null,
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -14
+            },
+            {
+              "level": 0.05,
+              "minutes": -12
+            },
+            {
+              "level": 0.1,
+              "minutes": -10
+            },
+            {
+              "level": 0.25,
+              "minutes": -4
+            },
+            {
+              "level": 0.5,
+              "minutes": 1
+            },
+            {
+              "level": 0.75,
+              "minutes": 9
+            },
+            {
+              "level": 0.9,
+              "minutes": 20
+            },
+            {
+              "level": 0.95,
+              "minutes": 34
+            },
+            {
+              "level": 0.975,
+              "minutes": 45
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -15
+            },
+            {
+              "level": 0.05,
+              "minutes": -13
+            },
+            {
+              "level": 0.1,
+              "minutes": -11
+            },
+            {
+              "level": 0.25,
+              "minutes": -5
+            },
+            {
+              "level": 0.5,
+              "minutes": 1
+            },
+            {
+              "level": 0.75,
+              "minutes": 10
+            },
+            {
+              "level": 0.9,
+              "minutes": 21
+            },
+            {
+              "level": 0.95,
+              "minutes": 35
+            },
+            {
+              "level": 0.975,
+              "minutes": 46
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 7
+    },
+    {
+      "id": "XA1091_A08_202502181059",
+      "flightCode": "XA 1091",
+      "from": "A08",
+      "to": "A13",
+      "date": "2025-02-18",
+      "depLocal": "10:59",
+      "arrLocal": "14:42",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundOnTime",
+        "inbound": {
+          "flightCode": "XA1090",
+          "from": "A12",
+          "delayMin": -5,
+          "turnaroundMin": 75
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -15
+            },
+            {
+              "level": 0.05,
+              "minutes": -13
+            },
+            {
+              "level": 0.1,
+              "minutes": -10
+            },
+            {
+              "level": 0.25,
+              "minutes": -5
+            },
+            {
+              "level": 0.5,
+              "minutes": -1
+            },
+            {
+              "level": 0.75,
+              "minutes": 6
+            },
+            {
+              "level": 0.9,
+              "minutes": 19
+            },
+            {
+              "level": 0.95,
+              "minutes": 28
+            },
+            {
+              "level": 0.975,
+              "minutes": 45
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -15
+            },
+            {
+              "level": 0.05,
+              "minutes": -13
+            },
+            {
+              "level": 0.1,
+              "minutes": -10
+            },
+            {
+              "level": 0.25,
+              "minutes": -5
+            },
+            {
+              "level": 0.5,
+              "minutes": -1
+            },
+            {
+              "level": 0.75,
+              "minutes": 6
+            },
+            {
+              "level": 0.9,
+              "minutes": 19
+            },
+            {
+              "level": 0.95,
+              "minutes": 28
+            },
+            {
+              "level": 0.975,
+              "minutes": 45
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 11
+    },
+    {
+      "id": "XB1402_A05_202502161629",
+      "flightCode": "XB 1402",
+      "from": "A05",
+      "to": "A13",
+      "date": "2025-02-16",
+      "depLocal": "16:29",
+      "arrLocal": "20:28",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundOnTime",
+        "inbound": {
+          "flightCode": "XB1401",
+          "from": "A10",
+          "delayMin": 13,
+          "turnaroundMin": 65
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -15
+            },
+            {
+              "level": 0.05,
+              "minutes": -13
+            },
+            {
+              "level": 0.1,
+              "minutes": -10
+            },
+            {
+              "level": 0.25,
+              "minutes": -3
+            },
+            {
+              "level": 0.5,
+              "minutes": 4
+            },
+            {
+              "level": 0.75,
+              "minutes": 11
+            },
+            {
+              "level": 0.9,
+              "minutes": 20
+            },
+            {
+              "level": 0.95,
+              "minutes": 30
+            },
+            {
+              "level": 0.975,
+              "minutes": 45
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -15
+            },
+            {
+              "level": 0.05,
+              "minutes": -13
+            },
+            {
+              "level": 0.1,
+              "minutes": -10
+            },
+            {
+              "level": 0.25,
+              "minutes": -3
+            },
+            {
+              "level": 0.5,
+              "minutes": 4
+            },
+            {
+              "level": 0.75,
+              "minutes": 11
+            },
+            {
+              "level": 0.9,
+              "minutes": 20
+            },
+            {
+              "level": 0.95,
+              "minutes": 30
+            },
+            {
+              "level": 0.975,
+              "minutes": 46
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 5
+    },
+    {
+      "id": "XB1881_A05_202502200841",
+      "flightCode": "XB 1881",
+      "from": "A05",
+      "to": "A01",
+      "date": "2025-02-20",
+      "depLocal": "08:41",
+      "arrLocal": "09:51",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundOnTime",
+        "inbound": {
+          "flightCode": "XB1880",
+          "from": "A04",
+          "delayMin": 0,
+          "turnaroundMin": 36
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -17
+            },
+            {
+              "level": 0.05,
+              "minutes": -14
+            },
+            {
+              "level": 0.1,
+              "minutes": -10
+            },
+            {
+              "level": 0.25,
+              "minutes": -5
+            },
+            {
+              "level": 0.5,
+              "minutes": 2
+            },
+            {
+              "level": 0.75,
+              "minutes": 7
+            },
+            {
+              "level": 0.9,
+              "minutes": 20
+            },
+            {
+              "level": 0.95,
+              "minutes": 30
+            },
+            {
+              "level": 0.975,
+              "minutes": 46
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -17
+            },
+            {
+              "level": 0.05,
+              "minutes": -14
+            },
+            {
+              "level": 0.1,
+              "minutes": -10
+            },
+            {
+              "level": 0.25,
+              "minutes": -5
+            },
+            {
+              "level": 0.5,
+              "minutes": 2
+            },
+            {
+              "level": 0.75,
+              "minutes": 6
+            },
+            {
+              "level": 0.9,
+              "minutes": 20
+            },
+            {
+              "level": 0.95,
+              "minutes": 30
+            },
+            {
+              "level": 0.975,
+              "minutes": 46
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": -7
+    },
+    {
+      "id": "XA2112_A02_202502151643",
+      "flightCode": "XA 2112",
+      "from": "A02",
+      "to": "A11",
+      "date": "2025-02-15",
+      "depLocal": "16:43",
+      "arrLocal": "19:26",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundLateSlack",
+        "inbound": {
+          "flightCode": "XA2111",
+          "from": "A11",
+          "delayMin": 22,
+          "turnaroundMin": 52
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -32
+            },
+            {
+              "level": 0.05,
+              "minutes": -15
+            },
+            {
+              "level": 0.1,
+              "minutes": -9
+            },
+            {
+              "level": 0.25,
+              "minutes": 0
+            },
+            {
+              "level": 0.5,
+              "minutes": 7
+            },
+            {
+              "level": 0.75,
+              "minutes": 16
+            },
+            {
+              "level": 0.9,
+              "minutes": 27
+            },
+            {
+              "level": 0.95,
+              "minutes": 40
+            },
+            {
+              "level": 0.975,
+              "minutes": 65
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -14
+            },
+            {
+              "level": 0.05,
+              "minutes": -11
+            },
+            {
+              "level": 0.1,
+              "minutes": -7
+            },
+            {
+              "level": 0.25,
+              "minutes": 0
+            },
+            {
+              "level": 0.5,
+              "minutes": 7
+            },
+            {
+              "level": 0.75,
+              "minutes": 16
+            },
+            {
+              "level": 0.9,
+              "minutes": 26
+            },
+            {
+              "level": 0.95,
+              "minutes": 36
+            },
+            {
+              "level": 0.975,
+              "minutes": 47
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": -4
+    },
+    {
+      "id": "XB2423_A08_202502181755",
+      "flightCode": "XB 2423",
+      "from": "A08",
+      "to": "A05",
+      "date": "2025-02-18",
+      "depLocal": "17:55",
+      "arrLocal": "19:18",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundLateSlack",
+        "inbound": {
+          "flightCode": "XB2422",
+          "from": "A12",
+          "delayMin": 15,
+          "turnaroundMin": 75
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -35
+            },
+            {
+              "level": 0.05,
+              "minutes": -17
+            },
+            {
+              "level": 0.1,
+              "minutes": -11
+            },
+            {
+              "level": 0.25,
+              "minutes": -6
+            },
+            {
+              "level": 0.5,
+              "minutes": 2
+            },
+            {
+              "level": 0.75,
+              "minutes": 16
+            },
+            {
+              "level": 0.9,
+              "minutes": 26
+            },
+            {
+              "level": 0.95,
+              "minutes": 41
+            },
+            {
+              "level": 0.975,
+              "minutes": 73
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -17
+            },
+            {
+              "level": 0.05,
+              "minutes": -13
+            },
+            {
+              "level": 0.1,
+              "minutes": -10
+            },
+            {
+              "level": 0.25,
+              "minutes": -6
+            },
+            {
+              "level": 0.5,
+              "minutes": 2
+            },
+            {
+              "level": 0.75,
+              "minutes": 16
+            },
+            {
+              "level": 0.9,
+              "minutes": 25
+            },
+            {
+              "level": 0.95,
+              "minutes": 38
+            },
+            {
+              "level": 0.975,
+              "minutes": 55
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 9
+    },
+    {
+      "id": "XB1792_A11_202502161602",
+      "flightCode": "XB 1792",
+      "from": "A11",
+      "to": "A06",
+      "date": "2025-02-16",
+      "depLocal": "16:02",
+      "arrLocal": "17:23",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundLateSlack",
+        "inbound": {
+          "flightCode": "XB1791",
+          "from": "A01",
+          "delayMin": 18,
+          "turnaroundMin": 78
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -33
+            },
+            {
+              "level": 0.05,
+              "minutes": -17
+            },
+            {
+              "level": 0.1,
+              "minutes": -11
+            },
+            {
+              "level": 0.25,
+              "minutes": -5
+            },
+            {
+              "level": 0.5,
+              "minutes": 2
+            },
+            {
+              "level": 0.75,
+              "minutes": 14
+            },
+            {
+              "level": 0.9,
+              "minutes": 30
+            },
+            {
+              "level": 0.95,
+              "minutes": 46
+            },
+            {
+              "level": 0.975,
+              "minutes": 67
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -15
+            },
+            {
+              "level": 0.05,
+              "minutes": -13
+            },
+            {
+              "level": 0.1,
+              "minutes": -10
+            },
+            {
+              "level": 0.25,
+              "minutes": -5
+            },
+            {
+              "level": 0.5,
+              "minutes": 2
+            },
+            {
+              "level": 0.75,
+              "minutes": 14
+            },
+            {
+              "level": 0.9,
+              "minutes": 29
+            },
+            {
+              "level": 0.95,
+              "minutes": 43
+            },
+            {
+              "level": 0.975,
+              "minutes": 49
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 10
+    },
+    {
+      "id": "XA1091_A04_202502161017",
+      "flightCode": "XA 1091",
+      "from": "A04",
+      "to": "A05",
+      "date": "2025-02-16",
+      "depLocal": "10:17",
+      "arrLocal": "12:59",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundLateTight",
+        "inbound": {
+          "flightCode": "XA1090",
+          "from": "A00",
+          "delayMin": 31,
+          "turnaroundMin": 40
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -24
+            },
+            {
+              "level": 0.05,
+              "minutes": -10
+            },
+            {
+              "level": 0.1,
+              "minutes": -3
+            },
+            {
+              "level": 0.25,
+              "minutes": 7
+            },
+            {
+              "level": 0.5,
+              "minutes": 10
+            },
+            {
+              "level": 0.75,
+              "minutes": 23
+            },
+            {
+              "level": 0.9,
+              "minutes": 33
+            },
+            {
+              "level": 0.95,
+              "minutes": 49
+            },
+            {
+              "level": 0.975,
+              "minutes": 70
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -15
+            },
+            {
+              "level": 0.05,
+              "minutes": -9
+            },
+            {
+              "level": 0.1,
+              "minutes": -1
+            },
+            {
+              "level": 0.25,
+              "minutes": 7
+            },
+            {
+              "level": 0.5,
+              "minutes": 10
+            },
+            {
+              "level": 0.75,
+              "minutes": 23
+            },
+            {
+              "level": 0.9,
+              "minutes": 32
+            },
+            {
+              "level": 0.95,
+              "minutes": 49
+            },
+            {
+              "level": 0.975,
+              "minutes": 61
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 20
+    },
+    {
+      "id": "XA2113_A13_202502171510",
+      "flightCode": "XA 2113",
+      "from": "A13",
+      "to": "A03",
+      "date": "2025-02-17",
+      "depLocal": "15:10",
+      "arrLocal": "17:37",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundLateTight",
+        "inbound": {
+          "flightCode": "XA2112",
+          "from": "A00",
+          "delayMin": 39,
+          "turnaroundMin": 38
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -22
+            },
+            {
+              "level": 0.05,
+              "minutes": -9
+            },
+            {
+              "level": 0.1,
+              "minutes": 6
+            },
+            {
+              "level": 0.25,
+              "minutes": 14
+            },
+            {
+              "level": 0.5,
+              "minutes": 20
+            },
+            {
+              "level": 0.75,
+              "minutes": 30
+            },
+            {
+              "level": 0.9,
+              "minutes": 33
+            },
+            {
+              "level": 0.95,
+              "minutes": 41
+            },
+            {
+              "level": 0.975,
+              "minutes": 62
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -13
+            },
+            {
+              "level": 0.05,
+              "minutes": -8
+            },
+            {
+              "level": 0.1,
+              "minutes": 7
+            },
+            {
+              "level": 0.25,
+              "minutes": 15
+            },
+            {
+              "level": 0.5,
+              "minutes": 20
+            },
+            {
+              "level": 0.75,
+              "minutes": 30
+            },
+            {
+              "level": 0.9,
+              "minutes": 32
+            },
+            {
+              "level": 0.95,
+              "minutes": 40
+            },
+            {
+              "level": 0.975,
+              "minutes": 53
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 44
+    },
+    {
+      "id": "XA1242_A06_202502191516",
+      "flightCode": "XA 1242",
+      "from": "A06",
+      "to": "A08",
+      "date": "2025-02-19",
+      "depLocal": "15:16",
+      "arrLocal": "16:51",
+      "forecast": {
+        "kind": "estimate",
+        "regime": "inboundLateTight",
+        "inbound": {
+          "flightCode": "XA1241",
+          "from": "A08",
+          "delayMin": 30,
+          "turnaroundMin": 56
+        },
+        "quantiles": {
+          "rotationAware": [
+            {
+              "level": 0.025,
+              "minutes": -23
+            },
+            {
+              "level": 0.05,
+              "minutes": -12
+            },
+            {
+              "level": 0.1,
+              "minutes": -9
+            },
+            {
+              "level": 0.25,
+              "minutes": -2
+            },
+            {
+              "level": 0.5,
+              "minutes": 3
+            },
+            {
+              "level": 0.75,
+              "minutes": 15
+            },
+            {
+              "level": 0.9,
+              "minutes": 28
+            },
+            {
+              "level": 0.95,
+              "minutes": 31
+            },
+            {
+              "level": 0.975,
+              "minutes": 56
+            }
+          ],
+          "pooled": [
+            {
+              "level": 0.025,
+              "minutes": -15
+            },
+            {
+              "level": 0.05,
+              "minutes": -11
+            },
+            {
+              "level": 0.1,
+              "minutes": -7
+            },
+            {
+              "level": 0.25,
+              "minutes": -1
+            },
+            {
+              "level": 0.5,
+              "minutes": 3
+            },
+            {
+              "level": 0.75,
+              "minutes": 15
+            },
+            {
+              "level": 0.9,
+              "minutes": 26
+            },
+            {
+              "level": 0.95,
+              "minutes": 31
+            },
+            {
+              "level": 0.975,
+              "minutes": 48
+            }
+          ]
+        }
+      },
+      "actualArrDelayMin": 2
+    }
+  ]
+}

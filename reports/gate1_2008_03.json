@@ -1,0 +1,37 @@
+{
+  "rows": 616090,
+  "date_min": "2008-03-01",
+  "date_max": "2008-03-31",
+  "carriers": 19,
+  "airports": 286,
+  "tails": 4886,
+  "cancelled_rate": 0.02626726614617994,
+  "diverted_rate": 0.0025385901410508206,
+  "operated_rows": 599907,
+  "tail_coverage": 0.9999949992248799,
+  "duplicate_tail_departures": 142,
+  "window_pairs": 462621,
+  "continuity": 0.9967186962978334,
+  "inbound_match_rate": 0.7686279804768763,
+  "inbound_delay_known_rate": 0.9986163612034621,
+  "rotation_depth_counts": {
+    "1": 138801,
+    "2": 114583,
+    "3": 102418,
+    "4": 84627,
+    "5": 61676,
+    "6+": 97799
+  },
+  "turnaround_min_quantiles": {
+    "p5": 20.0,
+    "p25": 30.0,
+    "p50": 41.0,
+    "p75": 57.0,
+    "p95": 119.89999999996508
+  },
+  "thresholds": {
+    "tail_coverage": 0.95,
+    "continuity": 0.9
+  },
+  "passed": true
+}

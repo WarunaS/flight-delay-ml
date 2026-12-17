@@ -1,0 +1,37 @@
+{
+  "rows": 539747,
+  "date_min": "2025-01-01",
+  "date_max": "2025-01-31",
+  "carriers": 14,
+  "airports": 329,
+  "tails": 5609,
+  "cancelled_rate": 0.030221566771098312,
+  "diverted_rate": 0.0021602713864088173,
+  "operated_rows": 523435,
+  "tail_coverage": 1.0,
+  "duplicate_tail_departures": 90,
+  "window_pairs": 377703,
+  "continuity": 0.9964813623402514,
+  "inbound_match_rate": 0.7190462999226265,
+  "inbound_delay_known_rate": 0.9989531689224016,
+  "rotation_depth_counts": {
+    "1": 147061,
+    "2": 115141,
+    "3": 96654,
+    "4": 72623,
+    "5": 40822,
+    "6+": 51134
+  },
+  "turnaround_min_quantiles": {
+    "p5": 33.0,
+    "p25": 45.0,
+    "p50": 57.0,
+    "p75": 73.0,
+    "p95": 170.0
+  },
+  "thresholds": {
+    "tail_coverage": 0.95,
+    "continuity": 0.9
+  },
+  "passed": true
+}
