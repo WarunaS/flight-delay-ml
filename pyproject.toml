@@ -1,7 +1,7 @@
 [project]
 name = "flightdelay"
 version = "0.1.0"
-description = "Rotation-aware conformal prediction intervals for flight arrival delay (MSc COMP1885 individual project)"
+description = "Rotation-aware conformal prediction intervals for flight arrival delay"
 requires-python = ">=3.11"
 dependencies = [
     "pandas>=2.2",
