@@ -1,96 +1,171 @@
-# flight-delay-ml
+# ✈️ flight-delay-ml
 
-Rotation-aware conformal prediction intervals for flight arrival delay.
-MSc Data Science, COMP1885 individual project.
+**Honest prediction intervals for flight arrival delay that know when the plane is running late.**
 
-**Question:** at a fixed target coverage, does calibrating conformal intervals by
-aircraft-rotation state reduce worst-subgroup coverage error for arrival delay,
-and what does it cost in interval width?
+![Python](https://img.shields.io/badge/python-3.11%2B-blue)
+![LightGBM](https://img.shields.io/badge/model-LightGBM-brightgreen)
+![Conformal](https://img.shields.io/badge/uncertainty-conformal%20prediction-purple)
+![License: MIT](https://img.shields.io/badge/license-MIT-yellow)
 
-Everything runs on public US BTS data. This project does not depend on the
-Maestro app. Any app integration is a later demo that reads this project's
-outputs.
+Most delay models give you one number: *"this flight will be 12 minutes late."*
+This project gives you a range you can trust instead: *"90% chance it arrives
+between 5 minutes early and 60 minutes late."* The range is also adjusted for the
+aircraft's **rotation**, meaning what happened on the plane's previous flight.
 
-## Setup
+Everything runs on public US Bureau of Transportation Statistics (BTS) data:
+**14 million flights** (2024–2025), with a replication on 2006–2008 data.
 
-```bash
-uv venv --python 3.12 .venv
-uv pip install --python .venv -e ".[dev]"
-.venv/bin/python -m pytest
-```
+---
 
-## Gate 1: rotation reconstruction (week 1)
+## 💡 The idea
 
-```bash
-.venv/bin/python scripts/gate1.py 2025 1
-```
+An aircraft flies several legs a day. If its inbound flight lands late and the
+scheduled turnaround is short, the delay carries forward. Delay models know this
+on average. Their **uncertainty**, however, is usually worst exactly on those
+flights: a "90% interval" might cover only 80% of them.
 
-The script downloads one BTS month, chains each aircraft's flights by tail
-number, and writes the results to `reports/gate1_2025_01.md`. If the BTS server
-refuses the download, get the ZIP in a browser (see `README_1885.txt`) and pass
-it with `--zip path/to/file.zip`.
+The project asks:
 
-## Stage 1: quantile models (baseline, LightGBM with and without rotation)
+> At a fixed target coverage, does calibrating prediction intervals **separately
+> for each rotation state** reduce the worst coverage error across groups of
+> flights, and how much wider do the intervals get?
 
-```bash
-.venv/bin/python scripts/train_stage1.py              # every BTS ZIP in data/raw/
-.venv/bin/python scripts/train_stage1.py --synthetic  # pipeline smoke test only
-```
+Each flight is put into one of four **rotation regimes**, using only information
+available before departure:
 
-Builds the modelling table, splits it by time (train → calib → valid → test),
-trains the three models and writes `reports/stage1_<data>.md`. Results are on
-the validation partition only. The test partition stays closed until Gate 4.
-
-LightGBM on macOS needs `brew install libomp`.
-
-## Everything at once
-
-```bash
-scripts/run_all.sh              # Gate 1 + Stages 1-3 on validation + app export
-scripts/run_all.sh --final      # also the test partition, once (Gate 4)
-scripts/run_all.sh --synthetic  # pipeline check on synthetic data
-```
-
-## Layout
-
-| Path | What |
+| Regime | Meaning |
 |---|---|
-| `src/flightdelay/config.py` | Paths, BTS URL, chaining rules, Gate 1 thresholds |
-| `src/flightdelay/download.py` | Fetches a BTS month into `data/raw/` |
-| `src/flightdelay/ingest.py` | Normalises BTS rows and recovers arrival dates across time zones |
-| `src/flightdelay/rotation.py` | Chains legs by tail number: inbound delay, turnaround slack, rotation depth |
-| `src/flightdelay/gate1.py` | Gate 1 statistics and report |
-| `src/flightdelay/features.py` | Pre-departure features as of prediction time (leakage rules), rotation regimes |
-| `src/flightdelay/dataset.py` | Raw months → modelling table (top-N airports, completed flights) |
-| `src/flightdelay/split.py` | Chronological split by whole days |
-| `src/flightdelay/models.py` | Naive quantile baseline, LightGBM quantile models |
-| `src/flightdelay/evaluate.py` | MAE, pinball loss, interval coverage and width, per regime |
-| `src/flightdelay/synthetic.py` | Synthetic BTS-shaped data for tests only |
-| `src/flightdelay/conformal.py` | Split conformal (CQR): pooled and Mondrian by rotation regime |
-| `src/flightdelay/uncertainty.py` | Bootstrap CIs over days, paired across methods |
-| `src/flightdelay/pipeline.py` | Shared loading, calibrated predictions, test-set guard |
-| `src/flightdelay/risk.py` | `p = 1 − F(T)`, Brier score, reliability curve |
-| `src/flightdelay/connections.py` | Same-carrier connections built from BTS, with outcomes |
-| `src/flightdelay/decision.py` | Decision simulation over assumed cost ratios (H4) |
-| `scripts/stage2_conformal.py`, `scripts/stage3_risk.py`, `scripts/export_app.py` | Stages 2–3 and the app export |
-| `data/reference/mct.csv` | Minimum connection times (cited rows only, default otherwise) |
-| `docs/leakage-audit.md` | Gate 3 deliverable |
-| `models/` | Saved LightGBM models (one file per quantile + `meta.json`), conformal corrections |
-| `scripts/` | Command-line entry points |
-| `tests/` | Unit tests on synthetic flights |
-| `data/sample/` | Small BTS sample of whole aircraft (committed) |
-| `data/raw/`, `data/interim/` | Full downloads and derived files (not committed) |
-| `docs/progress-log.md` | Dated log of work and decisions (evidence of incremental development) |
+| `first_leg` | First flight of the aircraft's day (no inbound leg) |
+| `inbound_on_time` | Inbound flight arrived less than 15 min late |
+| `inbound_late_slack` | Inbound was late, but the turnaround has ≥ 30 min to absorb it |
+| `inbound_late_tight` | Inbound was late **and** the turnaround is tight |
 
-## Roadmap (from the 12-week plan)
+## 📊 Results (held-out test set, Sep–Dec 2025, 986,915 flights)
 
-| Weeks | Step | Status |
+**90% target coverage:**
+
+| Method | Overall coverage | Worst-group coverage error | Mean width |
+|---|---|---|---|
+| LightGBM quantiles (no calibration) | 86.0% | 4.6 pts | 69.0 min |
+| Split conformal, pooled | 88.8% | 2.7 pts | 73.4 min |
+| **Mondrian conformal by rotation regime** | **88.8%** | **1.8 pts** | **73.5 min** |
+| Negative control (regimes shuffled) | 88.8% | 2.7 pts | 73.4 min |
+
+- Calibrating per rotation regime **cuts the worst-group coverage error by about a
+  third** (+0.9 pts, 95% CI [0.5, 1.3]) and costs only **0.1 min** of extra interval width.
+- The hardest group, `inbound_late_tight`, goes from **87.3% to 89.0%** coverage.
+- When the regime labels are shuffled, the gain disappears, so it comes from the rotation information.
+- Adding rotation features to the model lowers median absolute error from
+  **26.7 to 22.6 min** overall, and from **67.9 to 32.8 min** on tight late turnarounds.
+- The same pattern holds on the independent 2006–2008 data (+0.7 pts, CI [0.2, 1.0]).
+
+The full tables, with bootstrap confidence intervals, are in [`reports/`](reports/).
+
+## 🚀 Quick start
+
+```bash
+git clone https://github.com/WarunaS/flight-delay-ml.git
+cd flight-delay-ml
+
+python3 -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install -e ".[dev]"            # or: uv pip install -e ".[dev]"
+
+python -m pytest                   # unit tests, a few seconds
+```
+
+> **macOS:** LightGBM needs OpenMP, so run `brew install libomp` first.
+
+Check the whole pipeline end to end on synthetic data (about 1 minute):
+
+```bash
+scripts/run_all.sh --synthetic
+```
+
+## 📥 Getting the data
+
+The raw data is about 1 GB and isn't stored in the repo. The scripts download it
+and convert it to monthly ZIPs in `data/raw/`.
+
+| Study | Period | Source | Command |
+|---|---|---|---|
+| Main | Jan 2024 – Dec 2025 | [BTS mirror on Hugging Face](https://huggingface.co/datasets/rwcitek/bts) | `python scripts/import_hf.py 2024 2025` |
+| Replication | May 2006 – Apr 2008 | [ASA Data Expo 2009](https://doi.org/10.7910/DVN/HG7NV7) (CC0) | `python scripts/import_dataexpo.py 2006 2007 2008` |
+
+After the replication download, remove the months outside the study window:
+`rm data/raw/dataexpo/bts_2006_0[1-4].zip`
+
+A small sample is included in [`data/sample/`](data/sample/): every flight of a
+random 2% of aircraft, one file per month, so rotations stay intact. Use it to
+explore the data format without downloading anything.
+
+## 🔁 Reproducing the results
+
+```bash
+scripts/run_all.sh                                        # main study, validation set
+DATA=dataexpo RAW=data/raw/dataexpo scripts/run_all.sh   # replication study
+```
+
+A full run takes about 30 minutes per study on a 10-core laptop with 16 GB RAM.
+
+The test-set results above were produced **once**, with `--final`. Every
+`--final` run is logged in `reports/test_openings_<data>.json`, so the test set
+can be shown to have been opened only once. You don't need to run it again:
+the test results are already in [`reports/`](reports/).
+
+### Pipeline steps
+
+| Step | Script | What it does |
 |---|---|---|
-| 1 | Gate 1: rotation reconstruction on one month | Code ready, needs a real BTS month |
-| 2 | Claim-to-paper matrix (Gate 2) | Not started |
-| 3–4 | Full pipeline, baselines, leakage audit (Gate 3) | Code done and tested. Audit drafted in `docs/leakage-audit.md` (needs your sign-off) |
-| 5–6 | Rotation regimes frozen, rotation ablation (H1) | Code done (`train_stage1.py`). Regime thresholds are DRAFT until frozen |
-| 7–8 | Split and Mondrian conformal, negative control (H2, H3) | Code done (`stage2_conformal.py`) |
-| 9 | Connection risk `p = 1 − F(T)`, decision simulation (H4) | Code done (`stage3_risk.py`) |
-| 10 | Final test opened once, demo (Gate 4) | Code done (`--final`, logged). App export: `export_app.py` |
-| — | **Real results** | **Waiting for BTS data in `data/raw/`** |
+| 1. Rotation reconstruction | `scripts/gate1.py YEAR MONTH` | Chains each aircraft's flights by tail number and checks the match quality |
+| 2. Quantile models | `scripts/train_stage1.py` | Naive baseline, and LightGBM with and without rotation features |
+| 3. Conformal calibration | `scripts/stage2_conformal.py` | Pooled vs Mondrian (per-regime) conformal, plus a negative control |
+| 4. Connection risk | `scripts/stage3_risk.py` | Probability of missing a connection, reliability, and a cost-based decision simulation |
+| 5. Export | `scripts/export_app.py` | Calibrated example flights as JSON |
+
+Use `--data bts` or `--data dataexpo` (`--tag` for `train_stage1.py`) to pick the study.
+
+## 🧠 Method in brief
+
+1. **Rotation features.** Flights are linked by tail number to recover the inbound leg, its delay,
+   the scheduled turnaround slack and the position in the day's rotation. Only
+   information known before departure is used (see the [leakage audit](docs/leakage-audit.md)).
+2. **Quantile regression.** LightGBM predicts the 5th–95th percentiles of arrival delay.
+3. **Conformal calibration (CQR).** A separate calibration period corrects the
+   intervals so they reach the target coverage:
+   - *pooled*: one correction for all flights
+   - *Mondrian*: one correction **per rotation regime**
+4. **Honest evaluation.** The data is split by time (train → calibration → validation → test).
+   Confidence intervals come from a bootstrap over days.
+5. **Connection risk.** Calibrated intervals give *p(miss) = 1 − F(slack)*, which is
+   scored with the Brier score and reliability curves and used in a decision simulation.
+
+## 📁 Project layout
+
+```
+src/flightdelay/      core library
+  ingest.py           BTS loading, time-zone-safe arrival dates
+  rotation.py         tail-number chaining, inbound delay, turnaround slack
+  features.py         pre-departure features and rotation regimes
+  models.py           naive baseline + LightGBM quantile models
+  conformal.py        split conformal: pooled and Mondrian
+  evaluate.py         MAE, pinball loss, coverage and width per regime
+  uncertainty.py      paired bootstrap CIs over days
+  risk.py             connection-miss probability, Brier, reliability
+  decision.py         cost-based decision simulation
+scripts/              command-line entry points
+tests/                unit tests on synthetic flights
+data/sample/          small BTS sample (committed)
+data/reference/       minimum connection times
+models/               trained LightGBM models and conformal corrections
+reports/              every result table (Markdown + JSON)
+docs/                 leakage audit, development log
+```
+
+## 📜 Data and license
+
+- Flight records: US Bureau of Transportation Statistics, *Reporting Carrier
+  On-Time Performance* (public domain).
+- Code: [MIT License](LICENSE). You're welcome to use, adapt and build on it.
+
+Questions or ideas? Open an [issue](https://github.com/WarunaS/flight-delay-ml/issues).
